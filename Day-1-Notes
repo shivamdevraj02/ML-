@@ -1,0 +1,153 @@
+## Machine Learning :--
+
+Machine Learning (ML) is a branch of Artificial Intelligence that enables computers to learn from data and make predictions or decisions without being explicitly programmed for every task.
+
+Helps identify patterns, automate tasks and improve predictions using historical data.
+For example, an e-commerce business can analyze customer and sales data to understand buying behavior, while a healthcare organization can analyze patient data to identify health trends and improve patient care.
+
+
+## Artificial intelligence vs Machine Learning vs Deep Learning:--
+
+We often confuse the terms Artificial Intelligence (AI), Machine Learning (ML) and Deep Learning (DL), assuming they all mean the same thing. But in reality, they represent different levels of intelligent computing. AI is the broadest field, ML is a subset of AI and DL is a further subset of ML.
+
+
+1. Artificial Intelligence (AI):-
+Artificial intelligence is the field of computer science focused on creating systems that can perform tasks requiring human-like intelligence, such as reasoning, problem-solving and language understanding. AI can use rule-based methods as well as machine learning.
+
+Examples: Sophia robot, AI chatbots, fraud detection, medical diagnosis.
+2. Machine Learning (ML):-
+Machine Learning is a branch of AI that enables systems to learn patterns from data and use them to make predictions or decisions. Common approaches include supervised, unsupervised and reinforcement learning.
+
+
+
+Examples: Amazon recommendations, Netflix suggestions, spam detection.
+3. Deep Learning (DL):-
+Deep Learning is a subset of machine learning that uses multi-layer neural networks to learn complex patterns from data. It is widely used for tasks involving images, audio, text and video.
+
+Examples: Self-driving cars, facial recognition, voice assistants
+
+
+
+## Types of Machine Learning:--
+
+Machine Learning (ML) is a subfield of Artificial Intelligence (AI) that focuses on building algorithms and models that enable computers to learn from data and improve with experience without explicit programming for every task. In simple words, Machine Learning teaches systems to learn patterns and make decisions like humans by analyzing and learning from data.
+
+There are several types of machine learning, each with special characteristics and applications. Some of the main types of machine learning algorithms are as follows:
+
+1 Supervised Machine Learning
+2 Unsupervised Machine Learning
+3 Reinforcement Learning
+Additionally, there is a more specific category called Semi-Supervised Learning and Self-Supervised Learning, which combines elements of both supervised and unsupervised learning
+
+
+## 1. Supervised Machine Learning :--
+
+Supervised learning is defined as when a model gets trained on a "Labeled Dataset". Labelled datasets have both input and output parameters. In Supervised Learning algorithms learn to map points between inputs and correct outputs. It has both training and validation datasets labelled.
+
+Example: if we have a three sections , two for input (IQ and CGPA) and one for output (Placement) the the output dends on the inputs.
+
+### There are two main categories of supervised learning that are mentioned below:
+
+1. Classification:-
+Classification predicts categorical outputs, meaning it assigns data into predefined classes like spam/non-spam emails or disease risk categories. These algorithms learn to map input features to discrete labels. Here are some classification algorithms:
+
+1 Logistic Regression
+2 Decision Tree
+3 Random Forest
+4 K-Nearest Neighbors (KNN)
+5 Naive Bayes
+6 Support Vector Machine
+
+2. Regression:-
+Regression, predicts continuous values, such as house prices or product sales. It learns the relationship between input features and a numerical target variable. Here are some regression algorithms:
+
+1 Linear Regression
+2 Polynomial Regression
+3 Ridge Regression
+4 Lasso Regression
+5 Decision tree
+6 Random Forest
+
+## 2. Unsupervised Machine Learning:--
+Unsupervised Learning works with unlabeled data, meaning there are no predefined outputs. The algorithm finds hidden patterns, groups or relationships within the data on its own. It’s mainly used for clustering, dimensionality reduction and data visualization.
+
+unsupervised_learning
+Unsupervised Machine Learning
+Example: If you have customer data without labels, the algorithm can group similar customers based on purchase behavior useful for segmentation and marketing.
+
+There are two main categories of unsupervised learning that are mentioned below:
+
+1. Clustering
+Clustering is the process of grouping data points into clusters based on their similarity. This technique is useful for identifying patterns and relationships in data without the need for labeled examples. Common techniques include:
+
+K-Means
+DBSCAN
+Mean-shift
+
+2. Dimensionality Reduction Techniques
+Dimensionality reduction helps reduce the number of features while preserving important information. Common techniques include:
+
+Principal Component Analysis
+Independent Component Analysis
+
+3. Association Rule Learning
+Association rule learning is a technique for discovering relationships between items in a dataset. It identifies rules that indicate the presence of one item implies the presence of another item with a specific probability. Common techniques include:
+
+Apriori
+FP-growth
+Eclat
+
+4. Anamoly Detection
+
+
+## 3. Reinforcement Learning:-
+Reinforcement learning trains an agent to make a sequence of decisions through trial and error. The agent interacts with the environment, receives feedback in the form of rewards or penalties and learns optimal actions over time.
+
+agent
+Reinforcement Machine Learning
+Example: An AI agent learning to play chess gets positive feedback for good moves and negative for poor ones. Over time, it learns strategies to win more often.
+
+Here are some of most common reinforcement learning algorithms:
+
+Q-learning: Learns the best action for each state based on expected rewards.
+SARSA (State-Action-Reward-State-Action): Similar to Q-learning but updates values for the action actually taken.
+Deep Q-learning: Uses neural networks to handle complex state-action relationships
+Types of Reinforcement Learning
+Positive Reinforcement: Rewards desired behavior (e.g., giving points for correct answers).
+Negative Reinforcement: Removes negative outcomes to encourage good actions (e.g., turning off a buzzer after the right move).
+
+
+
+
+## 4. Semi-Supervised Learning: Supervised + Unsupervised Learning:-
+Semi-Supervised learning Semi-Supervised Learning combines both Supervised and Unsupervised approaches. It uses a small set of labeled data and a large set of unlabeled data for training useful when labeling is costly or time-consuming.
+
+machine_learning_model
+Semi-Supervised Learning
+Example: Consider that we are building a language translation model, having labeled translations for every sentence pair can be resources intensive. It allows the models to learn from labeled and unlabeled sentence pairs, making them more accurate. This technique has led to significant improvements in the quality of machine translation services.
+
+
+
+## What is Batch Learning?
+Batch learning, also termed offline learning, is that type of learning where the model undergoes a training process from the entire batch of data. Normally, it involves feeding of what is referred to as batch data, which includes inputting all available data at once into the learning algorithm; a process which results in the creation of a model that can be used to make the prediction. Once trained, the model is not updated by default; the only way to rebuild a given model is restructuring it with new data.
+
+### Key Characteristics of Batch Learning:
+
+
+
+Data Processing: Trained on the entire dataset and focused on deep learning algorithms.
+Model Update: Parameters in a model are updated rarely, and earlier they may need to be trained again with the entire dataset.
+Resource-Intensive: Extremely computationally and memory-intensive, where large amount of data is crunched.
+Predictive Performance: In some cases, it may achieve very high accuracy because of a detailed analysis of the data used in the training phase.
+
+
+
+## What is Online Learning?
+Machine learning with online learning is completed in stages, where the learned model is updated with a new model as new data arrives. Unlike machine learning models that can run on a dataset as a whole, the model makes a rather continuous or intermittent update with new data or a successive portion of it. This makes the model reactive to novelties and variations of the data flow and can be implemented easily.
+
+### Key Characteristics of Online Learning:
+
+Data Processing: Analyzes arriving data in small packets that come in a stream.
+Model Update: Models are changing all over the time, mostly in a real-time or nearly real-time environment.
+Resource Efficient: Sought in less quantity as well at any specific time in the computation course of action.
+Adaptive Performance: Able to make adjustments to the results of data regardless of the changes, which is good for changing climates.
