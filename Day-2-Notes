@@ -20,3 +20,15 @@ Self-Organizing Map (SOM)
 Learning Vector Quantization (LVQ)
 Locally Weighted Learning (LWL)
 Case-Based Reasoning 
+
+## Difference between Instance based and Model based:-
+
+The core difference is memorizing vs. generalizing: instance-based learning stores training examples and predicts by comparing new inputs to nearby ones, while model-based learning compresses training data into a mathematical formula or decision structure and predicts from that
+
+
+
+
+## Quick Intuition :--
+
+• Instance-based: Like solving a new math problem by flipping back to the closest solved examples in your notebook and matching their approach.
+• Model-based: Like learning the underlying rule (say, a formula or boundary) so you can answer directly without carrying the notebook around.
